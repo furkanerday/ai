@@ -1,5 +1,11 @@
 # @ai-sdk/openai
 
+## 3.0.149
+
+### Patch Changes
+
+- 1813680: Add the GPT-6.3 Astra model ID to OpenAI and AI Gateway.
+
 ## 3.0.148
 
 ### Patch Changes
